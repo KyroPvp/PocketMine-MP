@@ -48,6 +48,7 @@ class RecordSound implements Sound{
 				RecordType::DISK_CREATOR => LevelSoundEvent::RECORD_CREATOR,
 				RecordType::DISK_CREATOR_MUSIC_BOX => LevelSoundEvent::RECORD_CREATOR_MUSIC_BOX,
 				RecordType::DISK_FAR => LevelSoundEvent::RECORD_FAR,
+				RecordType::DISK_FLURRY => LevelSoundEvent::RECORD_FLURRY,
 				RecordType::DISK_LAVA_CHICKEN => LevelSoundEvent::RECORD_LAVA_CHICKEN,
 				RecordType::DISK_MALL => LevelSoundEvent::RECORD_MALL,
 				RecordType::DISK_MELLOHI => LevelSoundEvent::RECORD_MELLOHI,

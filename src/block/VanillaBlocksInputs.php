@@ -268,6 +268,7 @@ final class VanillaBlocksInputs extends RegistrySource{
 		self::register("heavy_core", fn(BID $id) => new HeavyCore($id, "Heavy Core", new Info(BreakInfo::pickaxe(10.0, null, 6000.0))));
 		self::register("hopper", fn(BID $id) => new Hopper($id, "Hopper", new Info(BreakInfo::pickaxe(3.0, ToolTier::WOOD, 24.0))), TileHopper::class);
 		self::register("ice", fn(BID $id) => new Ice($id, "Ice", new Info(BreakInfo::pickaxe(0.5))));
+		self::register("ice_crystal", fn(BID $id) => new IceCrystal($id, "Ice Crystal", new Info(BreakInfo::pickaxe(1.5))));
 
 		$updateBlockBreakInfo = new Info(new BreakInfo(1.0));
 		self::register("info_update", fn(BID $id) => new Opaque($id, "update!", $updateBlockBreakInfo));
@@ -658,6 +659,37 @@ final class VanillaBlocksInputs extends RegistrySource{
 		self::register("cinnabar_brick_slab", fn(BID $id) => new Slab($id, "Cinnabar Brick", $cinnabarBreakInfo));
 		self::register("cinnabar_brick_stairs", fn(BID $id) => new Stair($id, "Cinnabar Brick Stairs", $cinnabarBreakInfo));
 		self::register("cinnabar_brick_wall", fn(BID $id) => new Wall($id, "Cinnabar Brick Wall", $cinnabarBreakInfo));
+
+		$packedIceBrickBreakInfo = new Info(BreakInfo::pickaxe(0.5, ToolTier::WOOD));
+		self::register("packed_ice_bricks", fn(BID $id) => new Opaque($id, "Packed Ice Bricks", $packedIceBrickBreakInfo));
+		self::register("packed_ice_brick_slab", fn(BID $id) => new Slab($id, "Packed Ice Brick", $packedIceBrickBreakInfo));
+		self::register("packed_ice_brick_stairs", fn(BID $id) => new Stair($id, "Packed Ice Brick Stairs", $packedIceBrickBreakInfo));
+		self::register("packed_ice_brick_wall", fn(BID $id) => new Wall($id, "Packed Ice Brick Wall", $packedIceBrickBreakInfo));
+		self::register("chiseled_packed_ice", fn(BID $id) => new Opaque($id, "Chiseled Packed Ice", $packedIceBrickBreakInfo));
+
+		$snowBrickBreakInfo = new Info(BreakInfo::shovel(0.5, ToolTier::WOOD));
+		self::register("snow_bricks", fn(BID $id) => new Opaque($id, "Snow Bricks", $snowBrickBreakInfo));
+		self::register("snow_brick_slab", fn(BID $id) => new Slab($id, "Snow Brick", $snowBrickBreakInfo));
+		self::register("snow_brick_stairs", fn(BID $id) => new Stair($id, "Snow Brick Stairs", $snowBrickBreakInfo));
+		self::register("snow_brick_wall", fn(BID $id) => new Wall($id, "Snow Brick Wall", $snowBrickBreakInfo));
+
+		$calciteBreakInfo = new Info(BreakInfo::pickaxe(0.75, ToolTier::WOOD));
+		self::register("calcite_pillar", fn(BID $id) => new SimplePillar($id, "Calcite Pillar", $calciteBreakInfo));
+		self::register("calcite_slab", fn(BID $id) => new Slab($id, "Calcite", $calciteBreakInfo));
+		self::register("calcite_stairs", fn(BID $id) => new Stair($id, "Calcite Stairs", $calciteBreakInfo));
+		self::register("calcite_wall", fn(BID $id) => new Wall($id, "Calcite Wall", $calciteBreakInfo));
+
+		self::register("polished_calcite", fn(BID $id) => new Opaque($id, "Polished Calcite", $calciteBreakInfo));
+		self::register("polished_calcite_slab", fn(BID $id) => new Slab($id, "Polished Calcite", $calciteBreakInfo));
+		self::register("polished_calcite_stairs", fn(BID $id) => new Stair($id, "Polished Calcite Stairs", $calciteBreakInfo));
+		self::register("polished_calcite_wall", fn(BID $id) => new Wall($id, "Polished Calcite Wall", $calciteBreakInfo));
+
+		self::register("polished_calcite_bricks", fn(BID $id) => new Opaque($id, "Polished Calcite Bricks", $calciteBreakInfo));
+		self::register("polished_calcite_brick_slab", fn(BID $id) => new Slab($id, "Polished Calcite Brick", $calciteBreakInfo));
+		self::register("polished_calcite_brick_stairs", fn(BID $id) => new Stair($id, "Polished Calcite Brick Stairs", $calciteBreakInfo));
+		self::register("polished_calcite_brick_wall", fn(BID $id) => new Wall($id, "Polished Calcite Brick Wall", $calciteBreakInfo));
+
+		self::register("chiseled_soulshale", fn(BID $id) => new Opaque($id, "Chiseled Soulshale", new Info(BreakInfo::pickaxe(2.0, blastResistance: 30.0))));
 
 		self::registerBlocksR13();
 		self::registerBlocksR14();

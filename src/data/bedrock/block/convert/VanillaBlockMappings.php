@@ -482,6 +482,13 @@ final class VanillaBlockMappings{
 		$reg->mapSimple(Blocks::POLISHED_CINNABAR(), Ids::POLISHED_CINNABAR);
 		$reg->mapSimple(Blocks::CINNABAR_BRICKS(), Ids::CINNABAR_BRICKS);
 		$reg->mapSimple(Blocks::CHISELED_CINNABAR(), Ids::CHISELED_CINNABAR);
+
+		$reg->mapSimple(Blocks::PACKED_ICE_BRICKS(), Ids::PACKED_ICE_BRICKS);
+		$reg->mapSimple(Blocks::CHISELED_PACKED_ICE(), Ids::CHISELED_PACKED_ICE);
+		$reg->mapSimple(Blocks::SNOW_BRICKS(), Ids::SNOW_BRICKS);
+		$reg->mapSimple(Blocks::POLISHED_CALCITE(), Ids::POLISHED_CALCITE);
+		$reg->mapSimple(Blocks::POLISHED_CALCITE_BRICKS(), Ids::POLISHED_CALCITE_BRICKS);
+		$reg->mapSimple(Blocks::CHISELED_SOULSHALE(), Ids::CHISELED_SOULSHALE);
 	}
 
 	private static function registerColoredMappings(BlockSerializerDeserializerRegistrar $reg, CommonProperties $commonProperties) : void{
@@ -605,6 +612,7 @@ final class VanillaBlockMappings{
 		}
 
 		$reg->mapModel(Model::create(Blocks::GLOW_LICHEN(), Ids::GLOW_LICHEN)->properties([$commonProperties->multiFacingFlags]));
+		$reg->mapModel(Model::create(Blocks::ICE_CRYSTAL(), Ids::ICE_CRYSTAL)->properties([$commonProperties->blockFace]));
 		$reg->mapModel(Model::create(Blocks::RESIN_CLUMP(), Ids::RESIN_CLUMP)->properties([$commonProperties->multiFacingFlags]));
 
 		$reg->mapModel(Model::create(Blocks::VINES(), Ids::VINE)->properties([
@@ -895,6 +903,7 @@ final class VanillaBlockMappings{
 		$reg->mapSlab(Blocks::ANDESITE_SLAB(), "andesite");
 		$reg->mapSlab(Blocks::BLACKSTONE_SLAB(), "blackstone");
 		$reg->mapSlab(Blocks::BRICK_SLAB(), "brick");
+		$reg->mapSlab(Blocks::CALCITE_SLAB(), "calcite");
 		$reg->mapSlab(Blocks::CINNABAR_BRICK_SLAB(), "cinnabar_brick");
 		$reg->mapSlab(Blocks::CINNABAR_SLAB(), "cinnabar");
 		$reg->mapSlab(Blocks::COBBLED_DEEPSLATE_SLAB(), "cobbled_deepslate");
@@ -912,9 +921,12 @@ final class VanillaBlockMappings{
 		$reg->mapSlab(Blocks::MOSSY_STONE_BRICK_SLAB(), "mossy_stone_brick");
 		$reg->mapSlab(Blocks::MUD_BRICK_SLAB(), "mud_brick");
 		$reg->mapSlab(Blocks::NETHER_BRICK_SLAB(), "nether_brick");
+		$reg->mapSlab(Blocks::PACKED_ICE_BRICK_SLAB(), "packed_ice_brick");
 		$reg->mapSlab(Blocks::POLISHED_ANDESITE_SLAB(), "polished_andesite");
 		$reg->mapSlab(Blocks::POLISHED_BLACKSTONE_BRICK_SLAB(), "polished_blackstone_brick");
 		$reg->mapSlab(Blocks::POLISHED_BLACKSTONE_SLAB(), "polished_blackstone");
+		$reg->mapSlab(Blocks::POLISHED_CALCITE_BRICK_SLAB(), "polished_calcite_brick");
+		$reg->mapSlab(Blocks::POLISHED_CALCITE_SLAB(), "polished_calcite");
 		$reg->mapSlab(Blocks::POLISHED_CINNABAR_SLAB(), "polished_cinnabar");
 		$reg->mapSlab(Blocks::POLISHED_DEEPSLATE_SLAB(), "polished_deepslate");
 		$reg->mapSlab(Blocks::POLISHED_DIORITE_SLAB(), "polished_diorite");
@@ -933,6 +945,7 @@ final class VanillaBlockMappings{
 		$reg->mapSlab(Blocks::SMOOTH_RED_SANDSTONE_SLAB(), "smooth_red_sandstone");
 		$reg->mapSlab(Blocks::SMOOTH_SANDSTONE_SLAB(), "smooth_sandstone");
 		$reg->mapSlab(Blocks::SMOOTH_STONE_SLAB(), "smooth_stone");
+		$reg->mapSlab(Blocks::SNOW_BRICK_SLAB(), "snow_brick");
 		$reg->mapSlab(Blocks::STONE_BRICK_SLAB(), "stone_brick");
 		$reg->mapSlab(Blocks::STONE_SLAB(), "normal_stone");
 		$reg->mapSlab(Blocks::SULFUR_BRICK_SLAB(), "sulfur_brick");
@@ -945,6 +958,7 @@ final class VanillaBlockMappings{
 		$reg->mapStairs(Blocks::ANDESITE_STAIRS(), Ids::ANDESITE_STAIRS);
 		$reg->mapStairs(Blocks::BLACKSTONE_STAIRS(), Ids::BLACKSTONE_STAIRS);
 		$reg->mapStairs(Blocks::BRICK_STAIRS(), Ids::BRICK_STAIRS);
+		$reg->mapStairs(Blocks::CALCITE_STAIRS(), Ids::CALCITE_STAIRS);
 		$reg->mapStairs(Blocks::CINNABAR_BRICK_STAIRS(), Ids::CINNABAR_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::CINNABAR_STAIRS(), Ids::CINNABAR_STAIRS);
 		$reg->mapStairs(Blocks::COBBLED_DEEPSLATE_STAIRS(), Ids::COBBLED_DEEPSLATE_STAIRS);
@@ -959,9 +973,12 @@ final class VanillaBlockMappings{
 		$reg->mapStairs(Blocks::MOSSY_STONE_BRICK_STAIRS(), Ids::MOSSY_STONE_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::MUD_BRICK_STAIRS(), Ids::MUD_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::NETHER_BRICK_STAIRS(), Ids::NETHER_BRICK_STAIRS);
+		$reg->mapStairs(Blocks::PACKED_ICE_BRICK_STAIRS(), Ids::PACKED_ICE_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::POLISHED_ANDESITE_STAIRS(), Ids::POLISHED_ANDESITE_STAIRS);
 		$reg->mapStairs(Blocks::POLISHED_BLACKSTONE_BRICK_STAIRS(), Ids::POLISHED_BLACKSTONE_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::POLISHED_BLACKSTONE_STAIRS(), Ids::POLISHED_BLACKSTONE_STAIRS);
+		$reg->mapStairs(Blocks::POLISHED_CALCITE_BRICK_STAIRS(), Ids::POLISHED_CALCITE_BRICK_STAIRS);
+		$reg->mapStairs(Blocks::POLISHED_CALCITE_STAIRS(), Ids::POLISHED_CALCITE_STAIRS);
 		$reg->mapStairs(Blocks::POLISHED_CINNABAR_STAIRS(), Ids::POLISHED_CINNABAR_STAIRS);
 		$reg->mapStairs(Blocks::POLISHED_DEEPSLATE_STAIRS(), Ids::POLISHED_DEEPSLATE_STAIRS);
 		$reg->mapStairs(Blocks::POLISHED_DIORITE_STAIRS(), Ids::POLISHED_DIORITE_STAIRS);
@@ -979,6 +996,7 @@ final class VanillaBlockMappings{
 		$reg->mapStairs(Blocks::SMOOTH_QUARTZ_STAIRS(), Ids::SMOOTH_QUARTZ_STAIRS);
 		$reg->mapStairs(Blocks::SMOOTH_RED_SANDSTONE_STAIRS(), Ids::SMOOTH_RED_SANDSTONE_STAIRS);
 		$reg->mapStairs(Blocks::SMOOTH_SANDSTONE_STAIRS(), Ids::SMOOTH_SANDSTONE_STAIRS);
+		$reg->mapStairs(Blocks::SNOW_BRICK_STAIRS(), Ids::SNOW_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::STONE_BRICK_STAIRS(), Ids::STONE_BRICK_STAIRS);
 		$reg->mapStairs(Blocks::STONE_STAIRS(), Ids::NORMAL_STONE_STAIRS);
 		$reg->mapStairs(Blocks::SULFUR_BRICK_STAIRS(), Ids::SULFUR_BRICK_STAIRS);
@@ -992,6 +1010,7 @@ final class VanillaBlockMappings{
 			Ids::ANDESITE_WALL => Blocks::ANDESITE_WALL(),
 			Ids::BLACKSTONE_WALL => Blocks::BLACKSTONE_WALL(),
 			Ids::BRICK_WALL => Blocks::BRICK_WALL(),
+			Ids::CALCITE_WALL => Blocks::CALCITE_WALL(),
 			Ids::CINNABAR_BRICK_WALL => Blocks::CINNABAR_BRICK_WALL(),
 			Ids::CINNABAR_WALL => Blocks::CINNABAR_WALL(),
 			Ids::COBBLED_DEEPSLATE_WALL => Blocks::COBBLED_DEEPSLATE_WALL(),
@@ -1005,8 +1024,11 @@ final class VanillaBlockMappings{
 			Ids::MOSSY_STONE_BRICK_WALL => Blocks::MOSSY_STONE_BRICK_WALL(),
 			Ids::MUD_BRICK_WALL => Blocks::MUD_BRICK_WALL(),
 			Ids::NETHER_BRICK_WALL => Blocks::NETHER_BRICK_WALL(),
+			Ids::PACKED_ICE_BRICK_WALL => Blocks::PACKED_ICE_BRICK_WALL(),
 			Ids::POLISHED_BLACKSTONE_BRICK_WALL => Blocks::POLISHED_BLACKSTONE_BRICK_WALL(),
 			Ids::POLISHED_BLACKSTONE_WALL => Blocks::POLISHED_BLACKSTONE_WALL(),
+			Ids::POLISHED_CALCITE_BRICK_WALL => Blocks::POLISHED_CALCITE_BRICK_WALL(),
+			Ids::POLISHED_CALCITE_WALL => Blocks::POLISHED_CALCITE_WALL(),
 			Ids::POLISHED_CINNABAR_WALL => Blocks::POLISHED_CINNABAR_WALL(),
 			Ids::POLISHED_DEEPSLATE_WALL => Blocks::POLISHED_DEEPSLATE_WALL(),
 			Ids::POLISHED_SULFUR_WALL => Blocks::POLISHED_SULFUR_WALL(),
@@ -1016,6 +1038,7 @@ final class VanillaBlockMappings{
 			Ids::RED_SANDSTONE_WALL => Blocks::RED_SANDSTONE_WALL(),
 			Ids::RESIN_BRICK_WALL => Blocks::RESIN_BRICK_WALL(),
 			Ids::SANDSTONE_WALL => Blocks::SANDSTONE_WALL(),
+			Ids::SNOW_BRICK_WALL => Blocks::SNOW_BRICK_WALL(),
 			Ids::STONE_BRICK_WALL => Blocks::STONE_BRICK_WALL(),
 			Ids::SULFUR_BRICK_WALL => Blocks::SULFUR_BRICK_WALL(),
 			Ids::SULFUR_WALL => Blocks::SULFUR_WALL(),
@@ -1494,6 +1517,7 @@ final class VanillaBlockMappings{
 		$reg->mapModel(Model::create(Blocks::PURPUR(), Ids::PURPUR_BLOCK)->properties([
 			$commonProperties->dummyPillarAxis
 		]));
+		$reg->mapModel(Model::create(Blocks::CALCITE_PILLAR(), Ids::CALCITE_PILLAR)->properties([$commonProperties->pillarAxis]));
 		$reg->mapModel(Model::create(Blocks::PURPUR_PILLAR(), Ids::PURPUR_PILLAR)->properties([$commonProperties->pillarAxis]));
 
 		//Q

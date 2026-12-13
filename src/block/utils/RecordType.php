@@ -61,6 +61,7 @@ enum RecordType{
 	case DISK_CREATOR;
 	case DISK_CREATOR_MUSIC_BOX;
 	case DISK_FAR;
+	case DISK_FLURRY;
 	case DISK_LAVA_CHICKEN;
 	case DISK_MALL;
 	case DISK_MELLOHI;
@@ -90,6 +91,7 @@ enum RecordType{
 			self::DISK_CREATOR => ["Lena Raine - Creator", KnownTranslationFactory::item_record_creator_desc()],
 			self::DISK_CREATOR_MUSIC_BOX => ["Lena Raine - Creator (Music Box)", KnownTranslationFactory::item_record_creator_music_box_desc()],
 			self::DISK_FAR => ["C418 - far", KnownTranslationFactory::item_record_far_desc()],
+			self::DISK_FLURRY => ["Hyper Potions - Flurry", KnownTranslationFactory::item_record_flurry_desc()],
 			self::DISK_LAVA_CHICKEN => ["Hyper Potions - Lava Chicken", KnownTranslationFactory::item_record_lava_chicken_desc()],
 			self::DISK_MALL => ["C418 - mall", KnownTranslationFactory::item_record_mall_desc()],
 			self::DISK_MELLOHI => ["C418 - mellohi", KnownTranslationFactory::item_record_mellohi_desc()],

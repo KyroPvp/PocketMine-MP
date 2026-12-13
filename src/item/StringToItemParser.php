@@ -231,6 +231,10 @@ final class StringToItemParser extends StringToTParser{
 		$result->registerBlock("cake", fn() => Blocks::CAKE());
 		$result->registerBlock("cake_block", fn() => Blocks::CAKE());
 		$result->registerBlock("calcite", fn() => Blocks::CALCITE());
+		$result->registerBlock("calcite_pillar", fn() => Blocks::CALCITE_PILLAR());
+		$result->registerBlock("calcite_slab", fn() => Blocks::CALCITE_SLAB());
+		$result->registerBlock("calcite_stairs", fn() => Blocks::CALCITE_STAIRS());
+		$result->registerBlock("calcite_wall", fn() => Blocks::CALCITE_WALL());
 		$result->registerBlock("campfire", fn() => Blocks::CAMPFIRE());
 		$result->registerBlock("candle", fn() => Blocks::CANDLE());
 		$result->registerBlock("carpet", fn() => Blocks::CARPET());
@@ -262,11 +266,13 @@ final class StringToItemParser extends StringToTParser{
 		$result->registerBlock("chiseled_cinnabar", fn() => Blocks::CHISELED_CINNABAR());
 		$result->registerBlock("chiseled_deepslate", fn() => Blocks::CHISELED_DEEPSLATE());
 		$result->registerBlock("chiseled_nether_bricks", fn() => Blocks::CHISELED_NETHER_BRICKS());
+		$result->registerBlock("chiseled_packed_ice", fn() => Blocks::CHISELED_PACKED_ICE());
 		$result->registerBlock("chiseled_polished_blackstone", fn() => Blocks::CHISELED_POLISHED_BLACKSTONE());
 		$result->registerBlock("chiseled_quartz", fn() => Blocks::CHISELED_QUARTZ());
 		$result->registerBlock("chiseled_red_sandstone", fn() => Blocks::CHISELED_RED_SANDSTONE());
 		$result->registerBlock("chiseled_resin_bricks", fn() => Blocks::CHISELED_RESIN_BRICKS());
 		$result->registerBlock("chiseled_sandstone", fn() => Blocks::CHISELED_SANDSTONE());
+		$result->registerBlock("chiseled_soulshale", fn() => Blocks::CHISELED_SOULSHALE());
 		$result->registerBlock("chiseled_stone_bricks", fn() => Blocks::CHISELED_STONE_BRICKS());
 		$result->registerBlock("chiseled_sulfur", fn() => Blocks::CHISELED_SULFUR());
 		$result->registerBlock("chiseled_tuff", fn() => Blocks::CHISELED_TUFF());
@@ -742,6 +748,7 @@ final class StringToItemParser extends StringToTParser{
 		$result->registerBlock("hopper", fn() => Blocks::HOPPER());
 		$result->registerBlock("hopper_block", fn() => Blocks::HOPPER());
 		$result->registerBlock("ice", fn() => Blocks::ICE());
+		$result->registerBlock("ice_crystal", fn() => Blocks::ICE_CRYSTAL());
 		$result->registerBlock("inactive_redstone_lamp", fn() => Blocks::REDSTONE_LAMP());
 		$result->registerBlock("infested_chiseled_stone_brick", fn() => Blocks::INFESTED_CHISELED_STONE_BRICK());
 		$result->registerBlock("infested_cobblestone", fn() => Blocks::INFESTED_COBBLESTONE());
@@ -910,6 +917,10 @@ final class StringToItemParser extends StringToTParser{
 		$result->registerBlock("orange_tulip", fn() => Blocks::ORANGE_TULIP());
 		$result->registerBlock("oxeye_daisy", fn() => Blocks::OXEYE_DAISY());
 		$result->registerBlock("packed_ice", fn() => Blocks::PACKED_ICE());
+		$result->registerBlock("packed_ice_brick_slab", fn() => Blocks::PACKED_ICE_BRICK_SLAB());
+		$result->registerBlock("packed_ice_brick_stairs", fn() => Blocks::PACKED_ICE_BRICK_STAIRS());
+		$result->registerBlock("packed_ice_brick_wall", fn() => Blocks::PACKED_ICE_BRICK_WALL());
+		$result->registerBlock("packed_ice_bricks", fn() => Blocks::PACKED_ICE_BRICKS());
 		$result->registerBlock("packed_mud", fn() => Blocks::PACKED_MUD());
 		$result->registerBlock("pale_oak_button", fn() => Blocks::PALE_OAK_BUTTON());
 		$result->registerBlock("pale_oak_door", fn() => Blocks::PALE_OAK_DOOR());
@@ -947,6 +958,14 @@ final class StringToItemParser extends StringToTParser{
 		$result->registerBlock("polished_blackstone_slab", fn() => Blocks::POLISHED_BLACKSTONE_SLAB());
 		$result->registerBlock("polished_blackstone_stairs", fn() => Blocks::POLISHED_BLACKSTONE_STAIRS());
 		$result->registerBlock("polished_blackstone_wall", fn() => Blocks::POLISHED_BLACKSTONE_WALL());
+		$result->registerBlock("polished_calcite", fn() => Blocks::POLISHED_CALCITE());
+		$result->registerBlock("polished_calcite_brick_slab", fn() => Blocks::POLISHED_CALCITE_BRICK_SLAB());
+		$result->registerBlock("polished_calcite_brick_stairs", fn() => Blocks::POLISHED_CALCITE_BRICK_STAIRS());
+		$result->registerBlock("polished_calcite_brick_wall", fn() => Blocks::POLISHED_CALCITE_BRICK_WALL());
+		$result->registerBlock("polished_calcite_bricks", fn() => Blocks::POLISHED_CALCITE_BRICKS());
+		$result->registerBlock("polished_calcite_slab", fn() => Blocks::POLISHED_CALCITE_SLAB());
+		$result->registerBlock("polished_calcite_stairs", fn() => Blocks::POLISHED_CALCITE_STAIRS());
+		$result->registerBlock("polished_calcite_wall", fn() => Blocks::POLISHED_CALCITE_WALL());
 		$result->registerBlock("polished_cinnabar", fn() => Blocks::POLISHED_CINNABAR());
 		$result->registerBlock("polished_cinnabar_slab", fn() => Blocks::POLISHED_CINNABAR_SLAB());
 		$result->registerBlock("polished_cinnabar_stairs", fn() => Blocks::POLISHED_CINNABAR_STAIRS());
@@ -1096,6 +1115,10 @@ final class StringToItemParser extends StringToTParser{
 		$result->registerBlock("smooth_stone_slab", fn() => Blocks::SMOOTH_STONE_SLAB());
 		$result->registerBlock("snow", fn() => Blocks::SNOW());
 		$result->registerBlock("snow_block", fn() => Blocks::SNOW());
+		$result->registerBlock("snow_brick_slab", fn() => Blocks::SNOW_BRICK_SLAB());
+		$result->registerBlock("snow_brick_stairs", fn() => Blocks::SNOW_BRICK_STAIRS());
+		$result->registerBlock("snow_brick_wall", fn() => Blocks::SNOW_BRICK_WALL());
+		$result->registerBlock("snow_bricks", fn() => Blocks::SNOW_BRICKS());
 		$result->registerBlock("snow_layer", fn() => Blocks::SNOW_LAYER());
 		$result->registerBlock("soul_campfire", fn() => Blocks::SOUL_CAMPFIRE());
 		$result->registerBlock("soul_lantern", fn() => Blocks::SOUL_LANTERN());
@@ -1599,6 +1622,7 @@ final class StringToItemParser extends StringToTParser{
 		$result->register("record_creator", fn() => Items::RECORD_CREATOR());
 		$result->register("record_creator_music_box", fn() => Items::RECORD_CREATOR_MUSIC_BOX());
 		$result->register("record_far", fn() => Items::RECORD_FAR());
+		$result->register("record_flurry", fn() => Items::RECORD_FLURRY());
 		$result->register("record_lava_chicken", fn() => Items::RECORD_LAVA_CHICKEN());
 		$result->register("record_mall", fn() => Items::RECORD_MALL());
 		$result->register("record_mellohi", fn() => Items::RECORD_MELLOHI());
