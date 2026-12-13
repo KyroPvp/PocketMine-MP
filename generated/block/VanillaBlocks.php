@@ -144,6 +144,10 @@ final class VanillaBlocks{
 	private static CakeWithCandle $_mCAKE_WITH_CANDLE;
 	private static CakeWithDyedCandle $_mCAKE_WITH_DYED_CANDLE;
 	private static Opaque $_mCALCITE;
+	private static SimplePillar $_mCALCITE_PILLAR;
+	private static Slab $_mCALCITE_SLAB;
+	private static Stair $_mCALCITE_STAIRS;
+	private static Wall $_mCALCITE_WALL;
 	private static Campfire $_mCAMPFIRE;
 	private static Candle $_mCANDLE;
 	private static Carpet $_mCARPET;
@@ -177,11 +181,13 @@ final class VanillaBlocks{
 	private static Copper $_mCHISELED_COPPER;
 	private static Opaque $_mCHISELED_DEEPSLATE;
 	private static Opaque $_mCHISELED_NETHER_BRICKS;
+	private static Opaque $_mCHISELED_PACKED_ICE;
 	private static Opaque $_mCHISELED_POLISHED_BLACKSTONE;
 	private static SimplePillar $_mCHISELED_QUARTZ;
 	private static Opaque $_mCHISELED_RED_SANDSTONE;
 	private static Opaque $_mCHISELED_RESIN_BRICKS;
 	private static Opaque $_mCHISELED_SANDSTONE;
+	private static Opaque $_mCHISELED_SOULSHALE;
 	private static Opaque $_mCHISELED_STONE_BRICKS;
 	private static Opaque $_mCHISELED_SULFUR;
 	private static Opaque $_mCHISELED_TUFF;
@@ -485,6 +491,7 @@ final class VanillaBlocks{
 	private static Opaque $_mHONEYCOMB;
 	private static Hopper $_mHOPPER;
 	private static Ice $_mICE;
+	private static IceCrystal $_mICE_CRYSTAL;
 	private static InfestedStone $_mINFESTED_CHISELED_STONE_BRICK;
 	private static InfestedStone $_mINFESTED_COBBLESTONE;
 	private static InfestedStone $_mINFESTED_CRACKED_STONE_BRICK;
@@ -618,6 +625,10 @@ final class VanillaBlocks{
 	private static Flower $_mORANGE_TULIP;
 	private static Flower $_mOXEYE_DAISY;
 	private static PackedIce $_mPACKED_ICE;
+	private static Opaque $_mPACKED_ICE_BRICKS;
+	private static Slab $_mPACKED_ICE_BRICK_SLAB;
+	private static Stair $_mPACKED_ICE_BRICK_STAIRS;
+	private static Wall $_mPACKED_ICE_BRICK_WALL;
 	private static Opaque $_mPACKED_MUD;
 	private static WoodenButton $_mPALE_OAK_BUTTON;
 	private static CeilingCenterHangingSign $_mPALE_OAK_CEILING_CENTER_HANGING_SIGN;
@@ -656,6 +667,14 @@ final class VanillaBlocks{
 	private static Slab $_mPOLISHED_BLACKSTONE_SLAB;
 	private static Stair $_mPOLISHED_BLACKSTONE_STAIRS;
 	private static Wall $_mPOLISHED_BLACKSTONE_WALL;
+	private static Opaque $_mPOLISHED_CALCITE;
+	private static Opaque $_mPOLISHED_CALCITE_BRICKS;
+	private static Slab $_mPOLISHED_CALCITE_BRICK_SLAB;
+	private static Stair $_mPOLISHED_CALCITE_BRICK_STAIRS;
+	private static Wall $_mPOLISHED_CALCITE_BRICK_WALL;
+	private static Slab $_mPOLISHED_CALCITE_SLAB;
+	private static Stair $_mPOLISHED_CALCITE_STAIRS;
+	private static Wall $_mPOLISHED_CALCITE_WALL;
 	private static Opaque $_mPOLISHED_CINNABAR;
 	private static Slab $_mPOLISHED_CINNABAR_SLAB;
 	private static Stair $_mPOLISHED_CINNABAR_STAIRS;
@@ -780,6 +799,10 @@ final class VanillaBlocks{
 	private static Opaque $_mSMOOTH_STONE;
 	private static Slab $_mSMOOTH_STONE_SLAB;
 	private static Snow $_mSNOW;
+	private static Opaque $_mSNOW_BRICKS;
+	private static Slab $_mSNOW_BRICK_SLAB;
+	private static Stair $_mSNOW_BRICK_STAIRS;
+	private static Wall $_mSNOW_BRICK_WALL;
 	private static SnowLayer $_mSNOW_LAYER;
 	private static SoulCampfire $_mSOUL_CAMPFIRE;
 	private static SoulFire $_mSOUL_FIRE;
@@ -1027,6 +1050,10 @@ final class VanillaBlocks{
 			"cake_with_candle" => fn(CakeWithCandle $v) => self::$_mCAKE_WITH_CANDLE = $v,
 			"cake_with_dyed_candle" => fn(CakeWithDyedCandle $v) => self::$_mCAKE_WITH_DYED_CANDLE = $v,
 			"calcite" => fn(Opaque $v) => self::$_mCALCITE = $v,
+			"calcite_pillar" => fn(SimplePillar $v) => self::$_mCALCITE_PILLAR = $v,
+			"calcite_slab" => fn(Slab $v) => self::$_mCALCITE_SLAB = $v,
+			"calcite_stairs" => fn(Stair $v) => self::$_mCALCITE_STAIRS = $v,
+			"calcite_wall" => fn(Wall $v) => self::$_mCALCITE_WALL = $v,
 			"campfire" => fn(Campfire $v) => self::$_mCAMPFIRE = $v,
 			"candle" => fn(Candle $v) => self::$_mCANDLE = $v,
 			"carpet" => fn(Carpet $v) => self::$_mCARPET = $v,
@@ -1060,11 +1087,13 @@ final class VanillaBlocks{
 			"chiseled_copper" => fn(Copper $v) => self::$_mCHISELED_COPPER = $v,
 			"chiseled_deepslate" => fn(Opaque $v) => self::$_mCHISELED_DEEPSLATE = $v,
 			"chiseled_nether_bricks" => fn(Opaque $v) => self::$_mCHISELED_NETHER_BRICKS = $v,
+			"chiseled_packed_ice" => fn(Opaque $v) => self::$_mCHISELED_PACKED_ICE = $v,
 			"chiseled_polished_blackstone" => fn(Opaque $v) => self::$_mCHISELED_POLISHED_BLACKSTONE = $v,
 			"chiseled_quartz" => fn(SimplePillar $v) => self::$_mCHISELED_QUARTZ = $v,
 			"chiseled_red_sandstone" => fn(Opaque $v) => self::$_mCHISELED_RED_SANDSTONE = $v,
 			"chiseled_resin_bricks" => fn(Opaque $v) => self::$_mCHISELED_RESIN_BRICKS = $v,
 			"chiseled_sandstone" => fn(Opaque $v) => self::$_mCHISELED_SANDSTONE = $v,
+			"chiseled_soulshale" => fn(Opaque $v) => self::$_mCHISELED_SOULSHALE = $v,
 			"chiseled_stone_bricks" => fn(Opaque $v) => self::$_mCHISELED_STONE_BRICKS = $v,
 			"chiseled_sulfur" => fn(Opaque $v) => self::$_mCHISELED_SULFUR = $v,
 			"chiseled_tuff" => fn(Opaque $v) => self::$_mCHISELED_TUFF = $v,
@@ -1368,6 +1397,7 @@ final class VanillaBlocks{
 			"honeycomb" => fn(Opaque $v) => self::$_mHONEYCOMB = $v,
 			"hopper" => fn(Hopper $v) => self::$_mHOPPER = $v,
 			"ice" => fn(Ice $v) => self::$_mICE = $v,
+			"ice_crystal" => fn(IceCrystal $v) => self::$_mICE_CRYSTAL = $v,
 			"infested_chiseled_stone_brick" => fn(InfestedStone $v) => self::$_mINFESTED_CHISELED_STONE_BRICK = $v,
 			"infested_cobblestone" => fn(InfestedStone $v) => self::$_mINFESTED_COBBLESTONE = $v,
 			"infested_cracked_stone_brick" => fn(InfestedStone $v) => self::$_mINFESTED_CRACKED_STONE_BRICK = $v,
@@ -1501,6 +1531,10 @@ final class VanillaBlocks{
 			"orange_tulip" => fn(Flower $v) => self::$_mORANGE_TULIP = $v,
 			"oxeye_daisy" => fn(Flower $v) => self::$_mOXEYE_DAISY = $v,
 			"packed_ice" => fn(PackedIce $v) => self::$_mPACKED_ICE = $v,
+			"packed_ice_bricks" => fn(Opaque $v) => self::$_mPACKED_ICE_BRICKS = $v,
+			"packed_ice_brick_slab" => fn(Slab $v) => self::$_mPACKED_ICE_BRICK_SLAB = $v,
+			"packed_ice_brick_stairs" => fn(Stair $v) => self::$_mPACKED_ICE_BRICK_STAIRS = $v,
+			"packed_ice_brick_wall" => fn(Wall $v) => self::$_mPACKED_ICE_BRICK_WALL = $v,
 			"packed_mud" => fn(Opaque $v) => self::$_mPACKED_MUD = $v,
 			"pale_oak_button" => fn(WoodenButton $v) => self::$_mPALE_OAK_BUTTON = $v,
 			"pale_oak_ceiling_center_hanging_sign" => fn(CeilingCenterHangingSign $v) => self::$_mPALE_OAK_CEILING_CENTER_HANGING_SIGN = $v,
@@ -1539,6 +1573,14 @@ final class VanillaBlocks{
 			"polished_blackstone_slab" => fn(Slab $v) => self::$_mPOLISHED_BLACKSTONE_SLAB = $v,
 			"polished_blackstone_stairs" => fn(Stair $v) => self::$_mPOLISHED_BLACKSTONE_STAIRS = $v,
 			"polished_blackstone_wall" => fn(Wall $v) => self::$_mPOLISHED_BLACKSTONE_WALL = $v,
+			"polished_calcite" => fn(Opaque $v) => self::$_mPOLISHED_CALCITE = $v,
+			"polished_calcite_bricks" => fn(Opaque $v) => self::$_mPOLISHED_CALCITE_BRICKS = $v,
+			"polished_calcite_brick_slab" => fn(Slab $v) => self::$_mPOLISHED_CALCITE_BRICK_SLAB = $v,
+			"polished_calcite_brick_stairs" => fn(Stair $v) => self::$_mPOLISHED_CALCITE_BRICK_STAIRS = $v,
+			"polished_calcite_brick_wall" => fn(Wall $v) => self::$_mPOLISHED_CALCITE_BRICK_WALL = $v,
+			"polished_calcite_slab" => fn(Slab $v) => self::$_mPOLISHED_CALCITE_SLAB = $v,
+			"polished_calcite_stairs" => fn(Stair $v) => self::$_mPOLISHED_CALCITE_STAIRS = $v,
+			"polished_calcite_wall" => fn(Wall $v) => self::$_mPOLISHED_CALCITE_WALL = $v,
 			"polished_cinnabar" => fn(Opaque $v) => self::$_mPOLISHED_CINNABAR = $v,
 			"polished_cinnabar_slab" => fn(Slab $v) => self::$_mPOLISHED_CINNABAR_SLAB = $v,
 			"polished_cinnabar_stairs" => fn(Stair $v) => self::$_mPOLISHED_CINNABAR_STAIRS = $v,
@@ -1663,6 +1705,10 @@ final class VanillaBlocks{
 			"smooth_stone" => fn(Opaque $v) => self::$_mSMOOTH_STONE = $v,
 			"smooth_stone_slab" => fn(Slab $v) => self::$_mSMOOTH_STONE_SLAB = $v,
 			"snow" => fn(Snow $v) => self::$_mSNOW = $v,
+			"snow_bricks" => fn(Opaque $v) => self::$_mSNOW_BRICKS = $v,
+			"snow_brick_slab" => fn(Slab $v) => self::$_mSNOW_BRICK_SLAB = $v,
+			"snow_brick_stairs" => fn(Stair $v) => self::$_mSNOW_BRICK_STAIRS = $v,
+			"snow_brick_wall" => fn(Wall $v) => self::$_mSNOW_BRICK_WALL = $v,
 			"snow_layer" => fn(SnowLayer $v) => self::$_mSNOW_LAYER = $v,
 			"soul_campfire" => fn(SoulCampfire $v) => self::$_mSOUL_CAMPFIRE = $v,
 			"soul_fire" => fn(SoulFire $v) => self::$_mSOUL_FIRE = $v,
@@ -2338,6 +2384,26 @@ final class VanillaBlocks{
 		return clone self::$_mCALCITE;
 	}
 
+	public static function CALCITE_PILLAR() : SimplePillar{
+		if(!isset(self::$_mCALCITE_PILLAR)){ self::init(); }
+		return clone self::$_mCALCITE_PILLAR;
+	}
+
+	public static function CALCITE_SLAB() : Slab{
+		if(!isset(self::$_mCALCITE_SLAB)){ self::init(); }
+		return clone self::$_mCALCITE_SLAB;
+	}
+
+	public static function CALCITE_STAIRS() : Stair{
+		if(!isset(self::$_mCALCITE_STAIRS)){ self::init(); }
+		return clone self::$_mCALCITE_STAIRS;
+	}
+
+	public static function CALCITE_WALL() : Wall{
+		if(!isset(self::$_mCALCITE_WALL)){ self::init(); }
+		return clone self::$_mCALCITE_WALL;
+	}
+
 	public static function CAMPFIRE() : Campfire{
 		if(!isset(self::$_mCAMPFIRE)){ self::init(); }
 		return clone self::$_mCAMPFIRE;
@@ -2503,6 +2569,11 @@ final class VanillaBlocks{
 		return clone self::$_mCHISELED_NETHER_BRICKS;
 	}
 
+	public static function CHISELED_PACKED_ICE() : Opaque{
+		if(!isset(self::$_mCHISELED_PACKED_ICE)){ self::init(); }
+		return clone self::$_mCHISELED_PACKED_ICE;
+	}
+
 	public static function CHISELED_POLISHED_BLACKSTONE() : Opaque{
 		if(!isset(self::$_mCHISELED_POLISHED_BLACKSTONE)){ self::init(); }
 		return clone self::$_mCHISELED_POLISHED_BLACKSTONE;
@@ -2526,6 +2597,11 @@ final class VanillaBlocks{
 	public static function CHISELED_SANDSTONE() : Opaque{
 		if(!isset(self::$_mCHISELED_SANDSTONE)){ self::init(); }
 		return clone self::$_mCHISELED_SANDSTONE;
+	}
+
+	public static function CHISELED_SOULSHALE() : Opaque{
+		if(!isset(self::$_mCHISELED_SOULSHALE)){ self::init(); }
+		return clone self::$_mCHISELED_SOULSHALE;
 	}
 
 	public static function CHISELED_STONE_BRICKS() : Opaque{
@@ -4043,6 +4119,11 @@ final class VanillaBlocks{
 		return clone self::$_mICE;
 	}
 
+	public static function ICE_CRYSTAL() : IceCrystal{
+		if(!isset(self::$_mICE_CRYSTAL)){ self::init(); }
+		return clone self::$_mICE_CRYSTAL;
+	}
+
 	public static function INFESTED_CHISELED_STONE_BRICK() : InfestedStone{
 		if(!isset(self::$_mINFESTED_CHISELED_STONE_BRICK)){ self::init(); }
 		return clone self::$_mINFESTED_CHISELED_STONE_BRICK;
@@ -4708,6 +4789,26 @@ final class VanillaBlocks{
 		return clone self::$_mPACKED_ICE;
 	}
 
+	public static function PACKED_ICE_BRICKS() : Opaque{
+		if(!isset(self::$_mPACKED_ICE_BRICKS)){ self::init(); }
+		return clone self::$_mPACKED_ICE_BRICKS;
+	}
+
+	public static function PACKED_ICE_BRICK_SLAB() : Slab{
+		if(!isset(self::$_mPACKED_ICE_BRICK_SLAB)){ self::init(); }
+		return clone self::$_mPACKED_ICE_BRICK_SLAB;
+	}
+
+	public static function PACKED_ICE_BRICK_STAIRS() : Stair{
+		if(!isset(self::$_mPACKED_ICE_BRICK_STAIRS)){ self::init(); }
+		return clone self::$_mPACKED_ICE_BRICK_STAIRS;
+	}
+
+	public static function PACKED_ICE_BRICK_WALL() : Wall{
+		if(!isset(self::$_mPACKED_ICE_BRICK_WALL)){ self::init(); }
+		return clone self::$_mPACKED_ICE_BRICK_WALL;
+	}
+
 	public static function PACKED_MUD() : Opaque{
 		if(!isset(self::$_mPACKED_MUD)){ self::init(); }
 		return clone self::$_mPACKED_MUD;
@@ -4896,6 +4997,46 @@ final class VanillaBlocks{
 	public static function POLISHED_BLACKSTONE_WALL() : Wall{
 		if(!isset(self::$_mPOLISHED_BLACKSTONE_WALL)){ self::init(); }
 		return clone self::$_mPOLISHED_BLACKSTONE_WALL;
+	}
+
+	public static function POLISHED_CALCITE() : Opaque{
+		if(!isset(self::$_mPOLISHED_CALCITE)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE;
+	}
+
+	public static function POLISHED_CALCITE_BRICKS() : Opaque{
+		if(!isset(self::$_mPOLISHED_CALCITE_BRICKS)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_BRICKS;
+	}
+
+	public static function POLISHED_CALCITE_BRICK_SLAB() : Slab{
+		if(!isset(self::$_mPOLISHED_CALCITE_BRICK_SLAB)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_BRICK_SLAB;
+	}
+
+	public static function POLISHED_CALCITE_BRICK_STAIRS() : Stair{
+		if(!isset(self::$_mPOLISHED_CALCITE_BRICK_STAIRS)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_BRICK_STAIRS;
+	}
+
+	public static function POLISHED_CALCITE_BRICK_WALL() : Wall{
+		if(!isset(self::$_mPOLISHED_CALCITE_BRICK_WALL)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_BRICK_WALL;
+	}
+
+	public static function POLISHED_CALCITE_SLAB() : Slab{
+		if(!isset(self::$_mPOLISHED_CALCITE_SLAB)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_SLAB;
+	}
+
+	public static function POLISHED_CALCITE_STAIRS() : Stair{
+		if(!isset(self::$_mPOLISHED_CALCITE_STAIRS)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_STAIRS;
+	}
+
+	public static function POLISHED_CALCITE_WALL() : Wall{
+		if(!isset(self::$_mPOLISHED_CALCITE_WALL)){ self::init(); }
+		return clone self::$_mPOLISHED_CALCITE_WALL;
 	}
 
 	public static function POLISHED_CINNABAR() : Opaque{
@@ -5516,6 +5657,26 @@ final class VanillaBlocks{
 	public static function SNOW() : Snow{
 		if(!isset(self::$_mSNOW)){ self::init(); }
 		return clone self::$_mSNOW;
+	}
+
+	public static function SNOW_BRICKS() : Opaque{
+		if(!isset(self::$_mSNOW_BRICKS)){ self::init(); }
+		return clone self::$_mSNOW_BRICKS;
+	}
+
+	public static function SNOW_BRICK_SLAB() : Slab{
+		if(!isset(self::$_mSNOW_BRICK_SLAB)){ self::init(); }
+		return clone self::$_mSNOW_BRICK_SLAB;
+	}
+
+	public static function SNOW_BRICK_STAIRS() : Stair{
+		if(!isset(self::$_mSNOW_BRICK_STAIRS)){ self::init(); }
+		return clone self::$_mSNOW_BRICK_STAIRS;
+	}
+
+	public static function SNOW_BRICK_WALL() : Wall{
+		if(!isset(self::$_mSNOW_BRICK_WALL)){ self::init(); }
+		return clone self::$_mSNOW_BRICK_WALL;
 	}
 
 	public static function SNOW_LAYER() : SnowLayer{
